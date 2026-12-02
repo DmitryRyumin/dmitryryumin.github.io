@@ -348,6 +348,9 @@
     <a href="https://github.com/DmitryRyumin/DmitryRyumin/blob/master/certificates/IMAGE.pdf">
         <img src="https://img.shields.io/badge/Signal%20Processing%3A%20Image%20Communication-2-5DC7D4?&style=flat-square" alt="Reviewing Badge" />
     </a>
+    <a href="https://github.com/DmitryRyumin/DmitryRyumin/blob/master/certificates/UAIS.pdf">
+        <img src="https://img.shields.io/badge/Universal%20Access%20in%20the%20Information%20Society-2-58430A?&style=flat-square" alt="Reviewing Badge" />
+    </a>
     <a href="https://github.com/DmitryRyumin/DmitryRyumin/blob/master/certificates/AQUE.pdf">
         <img src="https://img.shields.io/badge/Aquacultural%20Engineering-1-53C0AF?&style=flat-square" alt="Reviewing Badge" />
     </a>
@@ -368,9 +371,6 @@
     </a>
     <a href="https://github.com/DmitryRyumin/DmitryRyumin/blob/master/certificates/CHBR.pdf">
         <img src="https://img.shields.io/badge/Computers%20in%20Human%20Behavior%20Reports-1-1B356C?&style=flat-square" alt="Reviewing Badge" />
-    </a>
-    <a href="https://github.com/DmitryRyumin/DmitryRyumin/blob/master/certificates/UAIS.pdf">
-        <img src="https://img.shields.io/badge/Universal%20Access%20in%20the%20Information%20Society-1-58430A?&style=flat-square" alt="Reviewing Badge" />
     </a>
     <a href="https://github.com/DmitryRyumin/DmitryRyumin/blob/master/certificates/DAS.pdf">
         <img src="https://img.shields.io/badge/Discover%20Applied%20Sciences-1-012B58?&style=flat-square" alt="Reviewing Badge" />
